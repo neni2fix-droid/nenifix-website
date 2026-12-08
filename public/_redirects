@@ -1,0 +1,5 @@
+# Legacy paths from the previous site.
+/Main.dc.html    /            301
+/Pricing.dc.html /            301
+/pricing         /            301
+/pricing/        /            301
